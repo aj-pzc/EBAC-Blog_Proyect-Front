@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+    <title>Registro de Usuarios al Newsletter</title>
+</head>
+<body >
+<header>
+        <div class="header">
+        <audio class="header__audio" autoplay controls loop><source src="media/Bella Notte.MP3" type="audio/mp3"></audio>
+        <svg class="header__logo" width=90 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455.731 455.731" xml:space="preserve"><path style="fill:#f89029" d="M0 0h455.731v455.731H0z"/><path style="fill:#fff" d="M349.922 190.236H335.85c-11.015 0-19.944-8.929-19.944-19.944v-1.389c0-46.252-37.495-83.747-83.747-83.747h-62.547c-46.252 0-83.747 37.495-83.747 83.747V286.83c0 46.252 37.495 83.747 83.747 83.747h116.507c46.252 0 83.747-37.495 83.747-83.747v-76.649c0-11.016-8.93-19.945-19.944-19.945m-176.726-32.66h66.74c9.019 0 16.33 7.311 16.33 16.33s-7.311 16.33-16.33 16.33h-66.74c-9.019 0-16.33-7.311-16.33-16.33s7.311-16.33 16.33-16.33m110.76 140.58h-110.76c-9.019 0-16.33-7.311-16.33-16.33s7.311-16.33 16.33-16.33h110.76c9.019 0 16.33 7.311 16.33 16.33s-7.312 16.33-16.33 16.33"/></svg>
+        <nav class="header__menu">
+            <ul class="header__menu-list">
+                <li class="header__menu-item"><a href="index.html">Inicio</a></li>
+                <li class="header__menu-item"><a href="formulario.html">Registro Newsletter</a></li>
+                <li class="header__menu-item"><a href="tablaPasta.html">Tabla de cocción</a></li>
+                <li class="header__menu-item"><a href="#recetas">Recetas</a></li>
+                <li class="header__menu-item"><a href="galeria.html">Galería</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>   
+    <main class="newsletter" >
+        <section>
+         <h1 class="newsletter__title">Formulario de registro </h1>
+         <p class="newsletter__title-legend">¡Regístrate y mantente al día con nuestras novedades!<p>
+        <form action="#" method="post">
+            <section>
+                <fieldset class="newsletter__form">
+                    <legend class="newsletter__form-legend">Registro al Newsletter</legend>
+                    <div class="newsletter-form__spacing"> 
+                        <label class="newsletter-form__label" for="name"> Ingresa tu nombre:</label>
+                        <input class="newsletter-form__input" type="text" id="name" name="name" required placeholder="Ejemplo: Juan Perez">
+                    </div>
+                    <div class="newsletter-form__spacing">
+                        <label class="newsletter-form__label" for="email">Ingresa tu email:</label>
+                        <input class="newsletter-form__input" type="email" id="email" name="email" required placeholder="Ejemplo: ****@ejemplo.com">
+                    </div>
+                    <div class="newsletter-form__spacing">
+                        <label class="newsletter-form__label" for="phone">Escribe tu teléfono:</label>
+                        <input class="newsletter-form__input" type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required placeholder="(123-456-7890)"/>
+                    </div>
+                </fieldset>
+            </section>
+            <section>
+                <fieldset class="newsletter__form">
+                    <legend class="newsletter__form-legend">Elige lo que quieres estar al dia con: </legend>
+                    <div class="newsletter-form__spacing">
+                        <input class="newsletter-form__checkbox" type="checkbox" id="newRecipes" name="newRecipes" value="newRecipes">
+                        <label class="newsletter-form__label" for="newRecipes">Nuevas Recetas</label>
+                    </div>
+                    <div class="newsletter-form__spacing">
+                        <input class="newsletter-form__checkbox" type="checkbox" id="newPost" name="newPost" value="post">
+                        <label class="newsletter-form__label" for="newPost">Nuevas Publicaciones</label>
+
+                    </div>
+                    <div class="newsletter-form__spacing">
+                        <input class="newsletter-form__checkbox" type="checkbox" id="promos" name="promos" value="promos">
+                        <label class="newsletter-form__label" for="promos">Productos y Promociones</label>
+                    </div>      
+                    <div class="newsletter-form__spacing">
+                        <label class="newsletter-form__label" for="notification">Como quieres que te notifiquemos </label>
+                        <select class="newsletter-form__select" id="notification" name="notification" required>   
+                            <option value="">---Seleccione una opción de notificación---</option>
+                            <option value="email">Email</option>
+                            <option value="sms">SMS</option>
+                            <option value="ambos">Ambos</option>
+                        </select>  
+                    </div>  
+                </fieldset>
+            </section>
+
+            <input class="newsletter-form__submit" type="submit" value="Enviar">
+        </form>
+        </section>
+    </main>
+    <footer >
+        <div class="footer">
+               <div class="footer__rights">© 2025 Pastas. Todos los derechos reservados.</div>
+                <div class="footer__signature">Creado por @ajpzc</div>
+        </div>
+    </footer>
+       
+</body>
+</html>
