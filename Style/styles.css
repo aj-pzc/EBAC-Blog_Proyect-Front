@@ -104,6 +104,11 @@ body {
 
 .post-pasta__history-vid{
     display: block;
+    display: block;
+    max-width: 100%;
+    border: none;
+    aspect-ratio: 16/9;
+    width: 100%;
     margin: 1rem auto;
 }
 
